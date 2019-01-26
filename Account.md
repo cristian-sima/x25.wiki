@@ -2,14 +2,14 @@ Contains all information about the current account.
 
 # <LoadAccount>
 
-It loads the account 
+It loads the account. The `appName` is the application for which is done the init-session
 
 Example:
 ```jsx
 
 import { LoadAccount } from "x25/Account";
 
-<LoadAccount>
+<LoadAccount appName="auto">
  <div />
 </LoadAccount>
 ```
