@@ -33,6 +33,7 @@ export const selectors = {
   getCurrentCompanyHasError,
   getCurrentCompanyShouldFetch,
   getCompanyModules,
+  getCurrentCompanyID,
 };
 
 ```
