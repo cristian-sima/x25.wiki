@@ -27,13 +27,15 @@ It does not display `<div />` until the account is loaded
 
 ```jsx
 export const selectors = {
-  getAccountCompanies,
   getCurrentAccount,
   getCurrentAccountIsFetching,
   getCurrentAccountShouldFetch,
   getCurrentAccountIsFetched,
   getCurrentAccountHasError,
+
   getIsCurrentAccountAdministrator,
+
+  getCurrentAccountCompanies,
 };
 
 ```
