@@ -1,7 +1,7 @@
 Contains all information about the current account.
 
 The module exports: 
-- ```jsx <LoadAccount appName="auto" />```
+- `<LoadAccount appName="auto" />`
 - `accountSelectors` 
 - `accountReducer`
 
