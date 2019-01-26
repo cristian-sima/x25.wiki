@@ -1,10 +1,10 @@
 
 The module `x25/Messages` has: 
-- `<LoadingMessage />`
-- `<ErrorMessage />` 
-- `<LargeErrorMessage />`
+- `<LoadingMessage ...props />`
+- `<ErrorMessage ...props />` 
+- `<LargeErrorMessage ...props />`
 
-## `<LoadingMessage />`
+## `<LoadingMessage ...props />`
 
 ```jsx
 type LoadingMessagePropTypes = {
@@ -14,7 +14,7 @@ type LoadingMessagePropTypes = {
 };
 ```
 
-## `<LargeErrorMessage />`, `<ErrorMessage />`
+## `<LargeErrorMessage ...props />`, `<ErrorMessage ...props />`
 
 ```jsx
 type ErrorMessageProps = {
