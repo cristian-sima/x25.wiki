@@ -5,7 +5,7 @@ The module `x25/Messages` has:
 - `<ErrorMessage />` 
 - `<LargeErrorMessage />`
 
-# LoadingMessage
+## `<LoadingMessage />`
 
 ```jsx
 type LoadingMessagePropTypes = {
@@ -15,7 +15,7 @@ type LoadingMessagePropTypes = {
 };
 ```
 
-# `<LargeErrorMessage />`, `<ErrorMessage />`
+## `<LargeErrorMessage />`, `<ErrorMessage />`
 
 ```jsx
 type ErrorMessageProps = {
