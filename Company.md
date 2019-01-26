@@ -1,20 +1,20 @@
 Contains all information about the current company.
 
 The module `x25/Company` has: 
-- `<LoadCompany appName="auto" />`
+- `<LoadCompany />`
 - `companySelectors` 
 - `companyReducer`
 
 # LoadCompany
 
-It loads the company. The `appName` is the application for which is done the init-session
+It loads the company
 
 Example:
 ```jsx
 
 import { LoadCompany } from "x25/Company";
 
-<LoadCompany appName="auto">
+<LoadCompany>
  <div />
 </LoadCompany>
 ```
