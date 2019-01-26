@@ -1,6 +1,11 @@
 Contains all information about the current account.
 
-# <LoadAccount>
+The module exports: 
+- ```jsx <LoadAccount appName="auto" />```
+- `accountSelectors` 
+- `accountReducer`
+
+# LoadAccount
 
 It loads the account. The `appName` is the application for which is done the init-session
 
@@ -17,9 +22,9 @@ import { LoadAccount } from "x25/Account";
 It does not display `<div />` until the account is loaded
 
 
-# reducer 
+# accountSelectors
 
-It contains the reducer function 
+It contains the selectors
 
 Example 
 
