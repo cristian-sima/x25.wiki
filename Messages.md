@@ -1,4 +1,3 @@
-Contains all information about the current account.
 
 The module `x25/Messages` has: 
 - `<LoadingMessage />`
