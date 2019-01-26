@@ -1,6 +1,6 @@
 Contains all information about the current account.
 
-The module exports: 
+The module `x25/Account` has: 
 - `<LoadAccount appName="auto" />`
 - `accountSelectors` 
 - `accountReducer`
