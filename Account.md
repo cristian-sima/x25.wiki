@@ -1,14 +1,13 @@
 Contains all information about the current account.
 
-# Load
+# <LoadAccount>
 
 It loads the account 
 
 Example:
 ```jsx
 
-import { LoadAccount } from "x25/Account/Load";
-
+import { LoadAccount } from "x25/Account";
 
 <LoadAccount>
  <div />
@@ -17,3 +16,13 @@ import { LoadAccount } from "x25/Account/Load";
 
 It does not display `<div />` until the account is loaded
 
+
+# reducer 
+
+It contains the reducer function 
+
+Example 
+
+```jsx
+
+```
