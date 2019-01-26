@@ -24,10 +24,16 @@ It does not display `<div />` until the account is loaded
 
 # accountSelectors
 
-It contains the selectors
-
-Example 
 
 ```jsx
+export const selectors = {
+  getAccountCompanies,
+  getCurrentAccount,
+  getCurrentAccountIsFetching,
+  getCurrentAccountShouldFetch,
+  getCurrentAccountIsFetched,
+  getCurrentAccountHasError,
+  getIsCurrentAccountAdministrator,
+};
 
 ```
