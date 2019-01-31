@@ -9,7 +9,7 @@ Use to create payments
     current={formValues}
   />
 </Payment>
-```jsx
+```
 
 Notes: 
 1. It accepts only one child
