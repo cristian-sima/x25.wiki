@@ -4,12 +4,10 @@ Use to create payments
 
 ```jsx
 <Payment application="smsalert">
-  {
-    <PayBoxForm
-      credits={creditsPerMonth}
-      current={formValues}
-    />
-  }
+  <PayBoxForm
+    credits={creditsPerMonth}
+    current={formValues}
+  />
 </Payment>
 ```jsx
 
